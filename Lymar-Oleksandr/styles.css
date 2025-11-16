@@ -1,0 +1,80 @@
+body {
+    background: #f4f6fa;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+.game-container {
+    max-width: 400px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+    padding: 24px;
+}
+.game-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+.timer, .flags {
+    font-size: 1.1em;
+    font-weight: 500;
+}
+#start-btn {
+    background: #2d8cf0;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 18px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+#start-btn:hover {
+    background: #1a6fb3;
+}
+.board-grid {
+    display: grid;
+    grid-template-columns: repeat(8, 32px);
+    grid-template-rows: repeat(8, 32px);
+    gap: 4px;
+    justify-content: center;
+}
+.cell {
+    width: 32px;
+    height: 32px;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    user-select: none;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+}
+.cell.closed {
+    background: #dbeafe;
+    border: 2px solid #93c5fd;
+}
+.cell.open {
+    background: #f1f5f9;
+    border: 2px solid #cbd5e1;
+    color: #2563eb;
+}
+.cell.flag {
+    background: #fef9c3;
+    border: 2px solid #fde047;
+    position: relative;
+}
+.cell.flag::after {
+    content: "🚩";
+    font-size: 1.2em;
+    position: absolute;
+}
+.cell.flag-mine {
+    background: #fee2e2;
+    border: 2px solid #f87171;
+    position: relative;

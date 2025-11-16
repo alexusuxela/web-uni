@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мінер — Візуалізація гри</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <header class="game-header">
+            <div class="timer">Час гри: <span id="timer">00:00</span></div>
+            <div class="flags">Доступні прапорці: <span id="flags">10</span></div>
+            <button id="start-btn">Нова гра</button>
+        </header>
+        <main class="game-board">
+            <h2>Поле гри</h2>
+            <div class="board-grid">
+                <!-- Клітинки гри, приклади різних станів -->
+                <div class="cell closed" title="Закрита клітинка"></div>
+                <div class="cell open" title="Відкрита клітинка">1</div>
+                <div class="cell flag-mine" title="Прапорець на міні"></div>
+                <div class="cell flag" title="Прапорець без міни"></div>
+                <div class="cell mine" title="Клітинка з міною"></div>
+                <div class="cell mine-clicked" title="Вибух міни"></div>
+                <!-- ...додайте більше клітинок для демонстрації -->
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
