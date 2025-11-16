@@ -78,3 +78,29 @@ body {
     background: #fee2e2;
     border: 2px solid #f87171;
     position: relative;
+}
+.cell.flag-mine::after {
+    content: "💣🚩";
+    font-size: 1em;
+    position: absolute;
+}
+.cell.mine {
+    background: #fee2e2;
+    border: 2px solid #f87171;
+    position: relative;
+}
+.cell.mine::after {
+    content: "💣";
+    font-size: 1.2em;
+    position: absolute;
+}
+.cell.mine-clicked {
+    background: #f87171;
+    border: 2px solid #b91c1c;
+    position: relative;
+}
+.cell.mine-clicked::after {
+    content: "💥";
+    font-size: 1.2em;
+    position: absolute;
+}
